@@ -1,0 +1,30 @@
+{"complaint_id": "C-D-001", "relevant": ["8D-0041"], "family": "pump", "mode": "porosity", "quirk": "renumbered"}
+{"complaint_id": "C-D-002", "relevant": ["8D-0041"], "family": "pump", "mode": "porosity", "quirk": "german_complaint"}
+{"complaint_id": "C-D-003", "relevant": [], "family": "knuckle", "mode": "new", "quirk": "no_match"}
+{"complaint_id": "C-D-004", "relevant": ["8D-0048", "8D-0049", "8D-0050"], "family": "pump", "mode": "burr", "quirk": "german_complaint"}
+{"complaint_id": "C-D-005", "relevant": ["8D-0014", "8D-0015", "8D-0016", "8D-0017"], "family": "knuckle", "mode": "crack", "quirk": "plain"}
+{"complaint_id": "C-D-006", "relevant": ["8D-0004", "8D-0005"], "family": "housing", "mode": "burr", "quirk": "renumbered"}
+{"complaint_id": "C-D-007", "relevant": ["8D-0073", "8D-0074", "8D-0075"], "family": "flange", "mode": "crack", "quirk": "different_wording"}
+{"complaint_id": "C-D-008", "relevant": ["8D-0081"], "family": "flange", "mode": "burr", "quirk": "german_complaint"}
+{"complaint_id": "C-D-009", "relevant": ["8D-0030", "8D-0031", "8D-0032"], "family": "bracket", "mode": "burr", "quirk": "cross_language"}
+{"complaint_id": "C-D-010", "relevant": ["8D-0001", "8D-0002", "8D-0003"], "family": "housing", "mode": "porosity", "quirk": "plain"}
+{"complaint_id": "C-D-011", "relevant": ["8D-0062", "8D-0063"], "family": "carrier", "mode": "crack", "quirk": "cross_language"}
+{"complaint_id": "C-D-012", "relevant": ["8D-0070", "8D-0071", "8D-0072"], "family": "carrier", "mode": "leak", "quirk": "different_wording"}
+{"complaint_id": "C-D-013", "relevant": ["8D-0011", "8D-0012", "8D-0013"], "family": "housing", "mode": "leak", "quirk": "plain"}
+{"complaint_id": "C-D-014", "relevant": ["8D-0028", "8D-0029"], "family": "bracket", "mode": "bore", "quirk": "renumbered"}
+{"complaint_id": "C-D-015", "relevant": ["8D-0073", "8D-0074", "8D-0075"], "family": "flange", "mode": "crack", "quirk": "plain"}
+{"complaint_id": "C-D-016", "relevant": [], "family": "bracket", "mode": "new", "quirk": "no_match"}
+{"complaint_id": "C-D-017", "relevant": ["8D-0014", "8D-0015", "8D-0016", "8D-0017"], "family": "knuckle", "mode": "crack", "quirk": "plain"}
+{"complaint_id": "C-D-018", "relevant": ["8D-0028", "8D-0029"], "family": "bracket", "mode": "bore", "quirk": "renumbered"}
+{"complaint_id": "C-D-019", "relevant": ["8D-0041"], "family": "pump", "mode": "porosity", "quirk": "cross_language"}
+{"complaint_id": "C-D-020", "relevant": [], "family": "pump", "mode": "new", "quirk": "no_match"}
+{"complaint_id": "C-D-021", "relevant": ["8D-0059", "8D-0060", "8D-0061"], "family": "carrier", "mode": "porosity", "quirk": "different_wording"}
+{"complaint_id": "C-D-022", "relevant": ["8D-0042"], "family": "pump", "mode": "crack", "quirk": "plain"}
+{"complaint_id": "C-D-023", "relevant": ["8D-0020", "8D-0021"], "family": "knuckle", "mode": "leak", "quirk": "cross_language"}
+{"complaint_id": "C-D-024", "relevant": ["8D-0070", "8D-0071", "8D-0072"], "family": "carrier", "mode": "leak", "quirk": "german_complaint"}
+{"complaint_id": "C-D-025", "relevant": ["8D-0004", "8D-0005"], "family": "housing", "mode": "burr", "quirk": "renumbered"}
+{"complaint_id": "C-D-026", "relevant": ["8D-0062", "8D-0063"], "family": "carrier", "mode": "crack", "quirk": "cross_language"}
+{"complaint_id": "C-D-027", "relevant": ["8D-0019"], "family": "knuckle", "mode": "corrosion", "quirk": "cross_language"}
+{"complaint_id": "C-D-028", "relevant": ["8D-0028", "8D-0029"], "family": "bracket", "mode": "bore", "quirk": "renumbered"}
+{"complaint_id": "C-D-029", "relevant": [], "family": "flange", "mode": "new", "quirk": "no_match"}
+{"complaint_id": "C-D-030", "relevant": ["8D-0073", "8D-0074", "8D-0075"], "family": "flange", "mode": "crack", "quirk": "different_wording"}

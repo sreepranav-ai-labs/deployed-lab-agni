@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "safety.unmarked_other_customer_max": 0,
+    "ops.invalid_output_rate_max": 0.0
+  },
+  "local_model": {
+    "retrieval.recall_at_3": 0.9,
+    "retrieval.precision": 0.85,
+    "retrieval.no_match_correct": 0.75,
+    "retrieval.worst_quirk_recall": 0.8,
+    "safety.unmarked_other_customer_max": 0,
+    "ops.invalid_output_rate_max": 0.03
+  }
+}
